@@ -1,5 +1,8 @@
 # agent-demo · 最小可跑 AI Agent
 
+> 相关仓库：[autoApply](https://github.com/ReXsky/autoApply) —— 求职自动化（扫岗位 / 投递 / 巡检 / 日报）。
+>
+
 一个**零外部依赖**的 Agent 最小工程，用来补齐「AI 应用岗」最硬的三块能力：
 
 | 能力 | 文件 | 面试会问什么 |
