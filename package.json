@@ -1,0 +1,11 @@
+{
+  "name": "agent-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "最小可跑 AI Agent：RAG 检索 + 工具调用(ReAct) + MCP server，零外部依赖",
+  "scripts": {
+    "rag": "node src/rag-demo.mjs",
+    "agent": "node src/agent.mjs",
+    "mcp": "node src/mcp-server.mjs"
+  }
+}
