@@ -11,6 +11,8 @@
 | **Agent / 工具调用** | `src/agent.mjs` `src/tools.mjs` | function calling 流程、ReAct 循环、怎么防死循环 |
 | **MCP 协议** | `src/mcp-server.mjs` | MCP 解决什么问题、和 function calling 的区别、怎么接客户端 |
 
+**先看 [docs/技能补全指南.md](docs/技能补全指南.md)** —— 基于武汉 10 份真实 Agent 岗 JD 归纳的 4 项差距与 4 周补法。
+
 配了示例文档 `data/docs/`（微前端、可视化大屏），内容取自真实项目经验，跑起来就能看到效果。
 
 ---
@@ -97,6 +99,7 @@ agent-demo/
 ├── data/docs/           示例文档（微前端、可视化大屏）
 ├── docs/
 │   ├── 学习路径.md      4 阶段，每周做什么、产出什么
+│   ├── 技能补全指南.md  ★ 基于 10 份真实 JD 的差距诊断与补法
 │   └── 面试话术.md      怎么把 demo 讲成项目经验
 ├── .env.example
 └── package.json
